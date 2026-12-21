@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111827">
+    <title>StudyFlow | Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body><div class="app"><aside class="sidebar">
+    <h2 class="logo">✦ StudyFlow</h2>
+
+    <nav>
+        <a href="#dashboard" class="active">▦ Dashboard</a>
+        <a href="#tasks">✓ My Tasks</a>
+        <a href="#subjects">📚 Subjects</a>
+        <a href="#timetable">◷ Timetable</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <p>STUDY SMARTER ✨</p>
+        <small>One step closer to your goals.</small>
+    </div>
+</aside>
+
+<main class="main-content">
+
+    <header class="topbar">
+        <div>
+            <p class="welcome">YOUR PERSONAL STUDY SPACE</p>
+            <h1>Let's make today count! 👋</h1>
+            <p id="todayDate"></p>
+        </div>
+
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <section id="dashboard">
+
+        <div class="hero">
+            <div>
+                <span class="badge">YOUR DAILY MOTIVATION</span>
+                <h2>Small steps.<br>Big achievements.</h2>
+                <p>Stay focused, organize your learning and achieve your goals.</p>
+                <a href="#tasks" class="hero-btn">Start Studying →</a>
+            </div>
+            <div class="hero-icon">🎯</div>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <span>📋</span>
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>✅</span>
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>⏳</span>
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>📈</span>
+                <p>Progress</p>
+                <h2 id="progress">0%</h2>
+            </div>
+
+        </div>
+
+        <div class="progress-card">
+            <div class="section-heading">
+                <h3>Your Daily Progress</h3>
+                <span id="progressLabel">0% completed</span>
+            </div>
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="tasks" class="content-section">
+        <div class="section-heading">
+            <div>
+                <h2>My Study Tasks</h2>
+                <p>Plan your work and make it happen.</p>
+            </div>
+        </div>
+
+        <form id="taskForm" class="task-form">
+            <input id="taskInput" type="text" placeholder="What do you need to study?" required>
+
+            <select id="subjectSelect">
+                <option value="General">General</option>
+                <option value="Cloud Computing">Cloud Computing</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Programming">Programming</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <input id="taskDate" type="date" required>
+
+            <select id="prioritySelect">
+                <option value="Normal">Normal</option>
+                <option value="High">High Priority</option>
+                <option value="Low">Low Priority</option>
+            </select>
+
+            <button type="submit">+ Add Task</button>
+        </form>
+
+        <div class="task-toolbar">
+            <h3>Your Tasks</h3>
+            <select id="filterSelect">
+                <option value="all">All Tasks</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+            </select>
+        </div>
+
+        <div id="taskList" class="task-list"></div>
+    </section>
+
+    <section id="subjects" class="content-section">
+        <h2>Explore Your Subjects 📚</h2>
+
+        <div class="subject-grid">
+            <div class="subject-card">☁️<h3>Cloud Computing</h3><p>Learn cloud technologies.</p></div>
+            <div class="subject-card">🔐<h3>Cybersecurity</h3><p>Build security knowledge.</p></div>
+            <div class="subject-card">💻<h3>Programming</h3><p>Improve coding skills.</p></div>
+            <div class="subject-card">📐<h3>Mathematics</h3><p>Practice and improve.</p></div>
+        </div>
+    </section>
+
+    <section id="timetable" class="content-section">
+        <h2>My Study Timetable 🕒</h2>
+
+        <div class="timetable">
+            <div><span>Morning</span><strong>Revision & Reading</strong></div>
+            <div><span>Afternoon</span><strong>College Subjects</strong></div>
+            <div><span>Evening</span><strong>Programming Practice</strong></div>
+            <div><span>Night</span><strong>Daily Revision</strong></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with 💙 for students | StudyFlow 2026</p>
+    </footer>
+
+</main>
+
+</div><script src="script.js"></script></body>
+</html>
